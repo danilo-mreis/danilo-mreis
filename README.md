@@ -1,16 +1,25 @@
-## Hi there 👋
+# Danilo Machado Reis
 
-<!--
-**DaniloTechTI/DaniloTechTI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Auxiliar de TI | Suporte Técnico — Rio de Janeiro/RJ
 
-Here are some ideas to get you started:
+Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2022), com experiência prática de janeiro de 2020 a dezembro de 2024 em manutenção de computadores, formatação, instalação de Windows, Microsoft Office e softwares técnicos como AutoCAD, Inventor e SolidWorks, além de suporte ao usuário.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu sei
+
+- Suporte técnico
+- Manutenção de computadores
+- Windows
+- Microsoft Office
+- PowerShell
+- JavaScript
+- HTML
+- CSS
+- React
+
+## Projeto
+
+- [central-de-suporte](https://github.com/DaniloTechTI/central-de-suporte) — Ferramenta em PowerShell para suporte técnico: inventário do PC, teste de rede, espaço em disco, programas instalados e relatório em HTML.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/danilo-machado-reis/
