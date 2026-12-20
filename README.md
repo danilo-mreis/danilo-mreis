@@ -18,7 +18,7 @@ Formado em Análise e Desenvolvimento de Sistemas (Estácio, 2022), com experiê
 
 ## Projeto
 
-- [central-de-suporte](https://github.com/DaniloTechTI/central-de-suporte) — Ferramenta em PowerShell para suporte técnico: inventário do PC, teste de rede, espaço em disco, programas instalados e relatório em HTML.
+- [central-de-suporte](https://github.com/danilo-mreis/central-de-suporte) — Ferramenta em PowerShell para suporte técnico: inventário do PC, teste de rede, espaço em disco, programas instalados e relatório em HTML.
 
 ## Contato
 
